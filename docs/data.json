@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:13:06+00:00",
+ "generated_at": "2026-11-30T09:20:19+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -11,7 +11,7 @@
    "adults": 2,
    "target": 2200,
    "deadline": "2027-03-01",
-   "days_left": 92,
+   "days_left": 91,
    "n": 179,
    "series": [
     {
@@ -742,7 +742,7 @@
    "median": 2333.0,
    "percentile": 56.42458100558659,
    "vs_low_pct": 21.328489880643488,
-   "days_tracked": 97,
+   "days_tracked": 98,
    "bucket_gap": 0.0,
    "bucket_thin": false,
    "n_options": 2,
@@ -1034,8 +1034,9 @@
      "tracked": false
     }
    ],
-   "change_7d": -8.313725490196077,
+   "change_7d": -2.0527859237536656,
    "change_30d": -10.933333333333334
   }
- ]
+ ],
+ "warning": "No fares returned for: St Lucia"
 }
