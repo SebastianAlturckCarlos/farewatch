@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:15:23+00:00",
+ "generated_at": "2026-12-03T15:43:03+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -11,8 +11,8 @@
    "adults": 2,
    "target": 2200,
    "deadline": "2027-03-01",
-   "days_left": 89,
-   "n": 183,
+   "days_left": 88,
+   "n": 184,
    "series": [
     {
      "t": "2026-08-24T18:02:10",
@@ -745,6 +745,10 @@
     {
      "t": "2026-12-02T22:15:23+00:00",
      "p": 2338.0
+    },
+    {
+     "t": "2026-12-03T15:43:03+00:00",
+     "p": 2338.0
     }
    ],
    "verdict": "BUY",
@@ -756,14 +760,14 @@
    "low": 1927.0,
    "high": 2634.0,
    "median": 2333.0,
-   "percentile": 55.19125683060109,
+   "percentile": 54.891304347826086,
    "vs_low_pct": 21.328489880643488,
-   "days_tracked": 100,
+   "days_tracked": 101,
    "bucket_gap": 0.0,
    "bucket_thin": false,
    "n_options": 2,
    "airline": "American",
-   "observed_at": "2026-12-02T22:15:23+00:00",
+   "observed_at": "2026-12-03T15:43:03+00:00",
    "estimate": false,
    "gateway": null,
    "stops": 1,
@@ -1050,8 +1054,8 @@
      "tracked": false
     }
    ],
-   "change_7d": -2.0527859237536656,
-   "change_30d": -4.3371522094926345
+   "change_7d": 5.457825890843482,
+   "change_30d": -5.877616747181964
   }
  ]
 }
