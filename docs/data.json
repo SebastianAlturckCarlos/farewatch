@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:15:41+00:00",
+ "generated_at": "2026-12-22T19:54:44+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -12,7 +12,7 @@
    "target": 2200,
    "deadline": "2027-03-01",
    "days_left": 69,
-   "n": 209,
+   "n": 210,
    "series": [
     {
      "t": "2026-08-24T18:02:10",
@@ -849,6 +849,10 @@
     {
      "t": "2026-12-18T18:04:55+00:00",
      "p": 2338.0
+    },
+    {
+     "t": "2026-12-22T19:54:44+00:00",
+     "p": 2338.0
     }
    ],
    "verdict": "BUY",
@@ -860,14 +864,14 @@
    "low": 1927.0,
    "high": 2634.0,
    "median": 2338.0,
-   "percentile": 48.32535885167464,
+   "percentile": 48.095238095238095,
    "vs_low_pct": 21.328489880643488,
    "days_tracked": 120,
-   "bucket_gap": null,
+   "bucket_gap": 0.0,
    "bucket_thin": false,
    "n_options": 2,
    "airline": "American",
-   "observed_at": "2026-12-18T18:04:55+00:00",
+   "observed_at": "2026-12-22T19:54:44+00:00",
    "estimate": false,
    "gateway": null,
    "stops": 1,
@@ -947,6 +951,36 @@
      "price": 1736.0,
      "stops": 2,
      "via": [
+      "CLT",
+      "MIA"
+     ],
+     "layovers": [
+      {
+       "at": "CLT",
+       "minutes": 501,
+       "label": "8h 21m"
+      },
+      {
+       "at": "MIA",
+       "minutes": 172,
+       "label": "2h 52m"
+      }
+     ],
+     "depart_at": "2027-06-14T17:20",
+     "arrive_at": "2027-06-15T13:58",
+     "total_label": "19h 38m",
+     "total_minutes": 1178,
+     "airline": "American",
+     "fits": false,
+     "why": "2 stops, lands next day, 8h layover",
+     "longest_layover": 501,
+     "tight": false,
+     "tracked": false
+    },
+    {
+     "price": 1784.0,
+     "stops": 2,
+     "via": [
       "Dallas Fort Worth",
       "MIA"
      ],
@@ -998,61 +1032,7 @@
      "tracked": false
     },
     {
-     "price": 2068.0,
-     "stops": 2,
-     "via": [
-      "ORD",
-      "MIA"
-     ],
-     "layovers": [
-      {
-       "at": "ORD",
-       "minutes": 435,
-       "label": "7h 15m"
-      },
-      {
-       "at": "MIA",
-       "minutes": 57,
-       "label": "57m"
-      }
-     ],
-     "depart_at": "2027-06-14T19:52",
-     "arrive_at": "2027-06-15T13:58",
-     "total_label": "17h 06m",
-     "total_minutes": 1026,
-     "airline": "American",
-     "fits": false,
-     "why": "2 stops, lands next day, 7h layover",
-     "longest_layover": 435,
-     "tight": true,
-     "tracked": false
-    },
-    {
-     "price": 2185.0,
-     "stops": 1,
-     "via": [
-      "MIA"
-     ],
-     "layovers": [
-      {
-       "at": "MIA",
-       "minutes": 1114,
-       "label": "18h 34m"
-      }
-     ],
-     "depart_at": "2027-06-14T11:23",
-     "arrive_at": "2027-06-15T13:58",
-     "total_label": "25h 35m",
-     "total_minutes": 1535,
-     "airline": "American",
-     "fits": false,
-     "why": "lands next day, 18h layover",
-     "longest_layover": 1114,
-     "tight": false,
-     "tracked": false
-    },
-    {
-     "price": 2197.0,
+     "price": 2067.0,
      "stops": 1,
      "via": [
       "ATL"
@@ -1100,7 +1080,31 @@
      "tracked": true
     },
     {
-     "price": 2975.0,
+     "price": 2558.0,
+     "stops": 1,
+     "via": [
+      "MIA"
+     ],
+     "layovers": [
+      {
+       "at": "MIA",
+       "minutes": 1114,
+       "label": "18h 34m"
+      }
+     ],
+     "depart_at": "2027-06-14T11:23",
+     "arrive_at": "2027-06-15T13:58",
+     "total_label": "25h 35m",
+     "total_minutes": 1535,
+     "airline": "American",
+     "fits": false,
+     "why": "lands next day, 18h layover",
+     "longest_layover": 1114,
+     "tight": false,
+     "tracked": false
+    },
+    {
+     "price": 2845.0,
      "stops": 1,
      "via": [
       "ATL"
@@ -1122,41 +1126,10 @@
      "longest_layover": 52,
      "tight": true,
      "tracked": false
-    },
-    {
-     "price": 5864.0,
-     "stops": 2,
-     "via": [
-      "Dallas Fort Worth",
-      "MIA"
-     ],
-     "layovers": [
-      {
-       "at": "Dallas Fort Worth",
-       "minutes": 210,
-       "label": "3h 30m"
-      },
-      {
-       "at": "MIA",
-       "minutes": 613,
-       "label": "10h 13m"
-      }
-     ],
-     "depart_at": "2027-06-14T14:44",
-     "arrive_at": "2027-06-15T13:58",
-     "total_label": "22h 14m",
-     "total_minutes": 1334,
-     "airline": "American",
-     "fits": false,
-     "why": "2 stops, lands next day, 10h layover",
-     "longest_layover": 613,
-     "tight": false,
-     "tracked": false
     }
    ],
    "change_7d": 0.0,
-   "change_30d": -2.0527859237536656
+   "change_30d": -8.313725490196077
   }
- ],
- "warning": "No fares returned for: St Lucia"
+ ]
 }
