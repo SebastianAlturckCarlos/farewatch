@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:50:34+00:00",
+ "generated_at": "2026-12-23T19:34:03+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -1129,7 +1129,7 @@
     }
    ],
    "change_7d": 0.0,
-   "change_30d": -8.313725490196077
+   "change_30d": -2.0527859237536656
   }
  ],
  "warning": "No fares returned for: St Lucia"
