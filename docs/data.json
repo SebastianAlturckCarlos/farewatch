@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:35:51+00:00",
+ "generated_at": "2026-12-31T20:30:19+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -1179,5 +1179,6 @@
    "change_7d": 0.0,
    "change_30d": 0.0
   }
- ]
+ ],
+ "warning": "No fares returned for: St Lucia"
 }
