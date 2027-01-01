@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:30:19+00:00",
+ "generated_at": "2027-01-01T07:50:57+00:00",
  "trips": [
   {
    "trip": "St Lucia",
@@ -11,7 +11,7 @@
    "adults": 2,
    "target": 2200,
    "deadline": "2027-03-01",
-   "days_left": 60,
+   "days_left": 59,
    "n": 213,
    "series": [
     {
@@ -878,7 +878,7 @@
    "median": 2338.0,
    "percentile": 47.417840375586856,
    "vs_low_pct": 21.328489880643488,
-   "days_tracked": 129,
+   "days_tracked": 130,
    "bucket_gap": 0.0,
    "bucket_thin": false,
    "n_options": 2,
